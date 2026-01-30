@@ -363,7 +363,7 @@ Atau gunakan:
 
 ## License
 
-MIT License - Silakan gunakan, modifikasi, dan distribusikan sesuai kebutuhan.
+Apache License 2.0
 
 ## Contributing
 
